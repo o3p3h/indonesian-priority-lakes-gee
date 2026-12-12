@@ -14,8 +14,8 @@ var activeModule  = 'MODIS_CHLA';        // Pilihan: 'LST', 'NDTI', 'NDCI', 'MOD
 
 // Pengaturan Waktunya
 var lakeGeom   = selectedAOI.geometry();
-var startMonth = 6; // Juni
-var endMonth   = 8; // Agustus
+var startMonth = 6;
+var endMonth   = 8;
 var yearList   = [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025];
 
 // Visualisasi Batas AOI
